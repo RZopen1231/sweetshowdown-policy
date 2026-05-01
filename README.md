@@ -1,11 +1,11 @@
-Sweet Showdown — Privacy Policy
+Kitchen Showdown — Privacy Policy
 ================================
 
 Last updated: 2026-04-29
 
 ## Plain-language summary
 
-Sweet Showdown collects nothing. Everything you make stays on your iPad
+Kitchen Showdown collects nothing. Everything you make stays on your iPad
 or iPhone. We don't have servers, accounts, or user logins. We don't
 talk to advertisers or analytics services. There is no in-app purchase.
 
@@ -33,14 +33,14 @@ talk to advertisers or analytics services. There is no in-app purchase.
 
 ## Network usage
 
-Sweet Showdown is fully offline by design. The only network activity is
+Kitchen Showdown is fully offline by design. The only network activity is
 Apple's local-only "Nearby" peer-to-peer Wi-Fi/Bluetooth discovery, used
 for the head-to-head Versus mode. **In v1, this feature is disabled.**
 No data ever leaves your local network in any release.
 
 ## Required-reason API declarations
 
-Per Apple's Privacy Manifest, Sweet Showdown declares the following
+Per Apple's Privacy Manifest, Kitchen Showdown declares the following
 required-reason APIs:
 
 - `UserDefaults` — to save your progress and settings (CA92.1)
@@ -50,7 +50,7 @@ required-reason APIs:
 
 ## Children and Family Sharing
 
-Sweet Showdown is in the Kids Category. We follow Apple's guidelines for
+Kitchen Showdown is in the Kids Category. We follow Apple's guidelines for
 apps targeting children, including:
 - No third-party analytics or advertising SDKs.
 - No external links exposed to the child without a parental gate.
